@@ -1,0 +1,27 @@
+{
+  "name": "mtm6407-static-site-oura0003",
+  "version": "1.0.0",
+  "description": "- **Name:** Lilia Ourabah\r - **Student number:** 041177721\r - **Static site generator:** VitePress\r - **Course:** MTM6407",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oura0003/mtm6407-static-site-oura0003.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/oura0003/mtm6407-static-site-oura0003/issues"
+  },
+  "homepage": "https://github.com/oura0003/mtm6407-static-site-oura0003#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.46"
+  }
+}
